@@ -1,0 +1,25 @@
+READY /r01/cmd_vel order=['front_left_wheel', 'front_right_wheel', 'rear_left_wheel', 'rear_right_wheel']
+SENSORS static imu=(0.0032614318471355496, 0.0001396244368081056, -2.817290815637472) gravity_z=9.621 scan_points=181 scan_center=2.431
+TEST forward dx=0.2213 dy=0.0011 yaw=-0.0007 direction_error=0.28deg peak_pitch=0.053deg rms_pitch=0.013deg peak_roll=0.089deg peak_pitch_rate=8.835deg/s scan_self_hits=2 scan_center_max_step=0.012m slip_proxy=0.0151m/s wheels=[1.507 1.569 1.523 1.662] pass=True
+STOP mode=zero speed=0.0073 yaw_rate=0.0012 peak_pitch=0.105deg pass=True
+TEST reverse dx=-0.2218 dy=-0.0007 yaw=0.0018 direction_error=0.18deg peak_pitch=0.088deg rms_pitch=0.048deg peak_roll=0.179deg peak_pitch_rate=6.008deg/s scan_self_hits=1 scan_center_max_step=0.012m slip_proxy=0.0107m/s wheels=[-1.52  -1.514 -1.536 -1.581] pass=True
+STOP mode=zero speed=0.0020 yaw_rate=0.0134 peak_pitch=0.084deg pass=True
+TEST left dx=0.0095 dy=0.1676 yaw=0.0224 direction_error=-3.26deg peak_pitch=0.174deg rms_pitch=0.064deg peak_roll=0.288deg peak_pitch_rate=12.919deg/s scan_self_hits=2 scan_center_max_step=0.002m slip_proxy=0.0364m/s wheels=[-1.196  1.307  1.475 -1.477] pass=True
+STOP mode=zero speed=0.0058 yaw_rate=0.0280 peak_pitch=0.051deg pass=True
+TEST right dx=-0.0086 dy=-0.1905 yaw=-0.0207 direction_error=-2.59deg peak_pitch=0.161deg rms_pitch=0.045deg peak_roll=0.311deg peak_pitch_rate=13.878deg/s scan_self_hits=3 scan_center_max_step=0.001m slip_proxy=0.0318m/s wheels=[ 1.46  -1.595 -1.399  1.679] pass=True
+STOP mode=zero speed=0.0017 yaw_rate=0.0000 peak_pitch=0.047deg pass=True
+TEST diagonal dx=0.1812 dy=0.1178 yaw=0.0209 direction_error=-11.96deg peak_pitch=0.216deg rms_pitch=0.075deg peak_roll=0.268deg peak_pitch_rate=8.900deg/s scan_self_hits=2 scan_center_max_step=0.011m slip_proxy=0.0283m/s wheels=[0.237 2.253 2.14  0.242] pass=True
+STOP mode=zero speed=0.0014 yaw_rate=0.0066 peak_pitch=0.171deg pass=True
+TEST counterclockwise dx=0.0027 dy=-0.0165 yaw=0.4507 direction_error=0.00deg peak_pitch=0.194deg rms_pitch=0.086deg peak_roll=0.295deg peak_pitch_rate=9.881deg/s scan_self_hits=3 scan_center_max_step=0.034m slip_proxy=0.0192m/s wheels=[-1.656  1.783 -1.839  1.835] pass=True
+STOP mode=zero speed=0.0011 yaw_rate=0.0025 peak_pitch=0.132deg pass=True
+TEST clockwise dx=-0.0010 dy=0.0085 yaw=-0.4541 direction_error=0.00deg peak_pitch=0.162deg rms_pitch=0.065deg peak_roll=0.256deg peak_pitch_rate=11.413deg/s scan_self_hits=2 scan_center_max_step=0.033m slip_proxy=0.0188m/s wheels=[ 1.865 -1.865  1.871 -1.914] pass=True
+STOP mode=watchdog speed=0.0024 yaw_rate=0.0254 peak_pitch=0.154deg pass=True
+SPEED 0.06 peak_pitch=0.097deg rms_pitch=0.040deg peak_pitch_rate=3.473deg/s
+STOP mode=zero speed=0.0023 yaw_rate=0.0003 peak_pitch=0.027deg pass=True
+SPEED 0.22 peak_pitch=0.146deg rms_pitch=0.073deg peak_pitch_rate=8.896deg/s
+STOP mode=zero speed=0.0013 yaw_rate=0.0018 peak_pitch=0.145deg pass=True
+SENSORS max_imu_clock_delta=0.004168s
+RESTART repeat=1 moving_before_stop=True uncommanded_drift=0.0007m pass=True
+RESTART repeat=2 moving_before_stop=True uncommanded_drift=0.0007m pass=True
+RESTART fresh_command_motion=True
+STOP mode=zero speed=0.0025 yaw_rate=0.0087 peak_pitch=0.059deg pass=True

@@ -53,9 +53,16 @@ def add_scan_fixture(stage):
 
 
 class Sensors:
-    def __init__(self, stage, robot, wheel_inverse):
+    def __init__(self, stage, robot, wheel_inverse, calibration=None, localization_scan=False):
         self.robot = robot
         self.wheel_inverse = wheel_inverse
+        if calibration:
+            self.wheel_variance = tuple(max(1e-6, calibration[key]["rmse"]**2)
+                                        for key in ("dvx", "dvy", "dwz"))
+            self.gyro_variance = max(1e-6, calibration["dgyro"]["rmse"]**2)
+        else:
+            self.wheel_variance = (0.01, 0.01, 0.04)
+            self.gyro_variance = None
         cache = UsdGeom.XformCache()
         chassis = stage.GetPrimAtPath(CHASSIS)
         imu_link = stage.GetPrimAtPath(IMU_LINK)
@@ -68,7 +75,9 @@ class Sensors:
         mount = UsdGeom.Xform.Define(stage, CHASSIS + "/R01Lidar")
         mount.AddTranslateOp().Set(Gf.Vec3d(*LIDAR_XYZ))
         self.query = omni.physx.get_physx_scene_query_interface()
-        self.ray_angles = np.linspace(-math.pi / 2, math.pi / 2, RAYS)
+        self.max_range = 20.0 if localization_scan else MAX_RANGE
+        self.ray_angles = (np.linspace(-math.pi, math.pi, 360, endpoint=False)
+                           if localization_scan else np.linspace(-math.pi / 2, math.pi / 2, RAYS))
         self.rays = [Gf.Vec3d(math.cos(angle), math.sin(angle), 0)
                      for angle in self.ray_angles]
         self.reset()
@@ -123,7 +132,8 @@ class Sensors:
             write_quaternion(msg.orientation, reading["orientation"])
             write_vector(msg.angular_velocity, reading["ang_vel"])
             write_vector(msg.linear_acceleration, reading["lin_acc"])
-            # ROS Imu specifies all-zero covariance for unknown uncertainty.
+            if self.gyro_variance is not None:
+                msg.angular_velocity_covariance = [1e6, 0., 0., 0., 1e6, 0., 0., 0., self.gyro_variance]
             self.imu_pub.publish(msg)
             self.last_imu = msg
         if self.frame % ODOM_DIVIDER == 0:
@@ -145,7 +155,8 @@ class Sensors:
         # Only planar twist is intended for future fusion after calibration.
         for i, variance in enumerate((1.0, 1.0, 1e6, 1e6, 1e6, 1.0)):
             msg.pose.covariance[7*i] = variance
-        for i, variance in enumerate((0.01, 0.01, 1e6, 1e6, 1e6, 0.04)):
+        vx_var, vy_var, wz_var = self.wheel_variance
+        for i, variance in enumerate((vx_var, vy_var, 1e6, 1e6, 1e6, wz_var)):
             msg.twist.covariance[7*i] = variance
         self.odom_pub.publish(msg)
 
@@ -169,7 +180,7 @@ class Sensors:
         origin = tuple(position + np.array(rotation.Transform(Gf.Vec3d(*LIDAR_XYZ))))
         ranges, occlusions = [], []
         for angle, ray in zip(self.ray_angles, self.rays):
-            hit = self.query.raycast_closest(origin, tuple(rotation.Transform(ray)), MAX_RANGE)
+            hit = self.query.raycast_closest(origin, tuple(rotation.Transform(ray)), self.max_range)
             if hit["hit"]:
                 distance = hit["distance"]
                 collision = str(hit["collision"])
@@ -189,7 +200,7 @@ class Sensors:
         msg.angle_increment = float(self.ray_angles[1] - self.ray_angles[0])
         msg.scan_time = period
         msg.time_increment = 0.0  # All rays are sampled at the same physics instant.
-        msg.range_min, msg.range_max = MIN_RANGE, MAX_RANGE
+        msg.range_min, msg.range_max = MIN_RANGE, self.max_range
         msg.ranges = ranges
         self.scan_pub.publish(msg)
         self.last_scan = (msg, len(occlusions))

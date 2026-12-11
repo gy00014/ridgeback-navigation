@@ -1,0 +1,57 @@
+[
+  {
+    "trial": "s_curve",
+    "mode": "path",
+    "status": 6,
+    "success": false,
+    "start_x": -0.0008612824603915215,
+    "start_y": -4.0001139640808105,
+    "start_yaw_deg": -0.029007789438863684,
+    "final_x": 1.701368808746338,
+    "final_y": -3.998605489730835,
+    "final_yaw_deg": 0.02244340565637441,
+    "xy_error": 0.09864104899587843,
+    "yaw_error_deg": 0.02244340565637441,
+    "path_rmse": 0.07327433797483,
+    "path_max": 0.2534095230445903,
+    "duration": 25.166667979,
+    "sampled_duration": 27.266668089,
+    "max_accel": 0.5545464336633055,
+    "max_decel": 0.5226685525142166,
+    "max_jerk": 9.456556731232276,
+    "max_angular_accel": 0.9959138485323529,
+    "max_angular_jerk": 17.610054315019966,
+    "peak_pitch_deg": 0.19503822193469003,
+    "rms_pitch_deg": 0.06740646215846911,
+    "peak_pitch_rate_deg_s": 11.354554287553388,
+    "stop_speed": 0.0007976279848342423,
+    "stop_yaw_speed": 0.0006432582929343419,
+    "stop_displacement": 0.0008196396359183898,
+    "settle_time": null,
+    "stable_duration": 0.0,
+    "collisions": 0,
+    "ekf_position_rmse": 0.06699039815200025,
+    "ekf_yaw_rmse_deg": 0.3898150438577068,
+    "ekf_twist_rmse": [
+      0.009341330016557094,
+      0.0078198718766513,
+      0.01869349095369399
+    ],
+    "ekf_samples": 819,
+    "wheel_position_rmse": 0.07172991630989904,
+    "wheel_yaw_rmse_deg": 0.44092565336355743,
+    "wheel_twist_rmse": [
+      0.009986756830700534,
+      0.00868120748565302,
+      0.01798121036211658
+    ],
+    "wheel_samples": 819,
+    "estimated_final_xy": [
+      1.7726973662979633,
+      -3.9138423070043262
+    ],
+    "estimated_final_yaw_deg": 0.7726099441877048,
+    "map_position_error_m": 0.11078158812872761,
+    "map_yaw_error_deg": 0.7501665385313304
+  }
+]

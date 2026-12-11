@@ -1,0 +1,12 @@
+<root BTCPP_format="4" main_tree_to_execute="Navigate">
+  <BehaviorTree ID="Navigate">
+    <Sequence>
+      <ComputePathToPose goal="{goal}" path="{raw_path}" planner_id="Grid"
+                         error_code_id="{compute_path_error_code}"/>
+      <SmoothPath unsmoothed_path="{raw_path}" smoothed_path="{path}"
+                  smoother_id="simple" max_smoothing_duration="1.0" check_for_collisions="true"/>
+      <FollowPath path="{path}" controller_id="FollowPath" goal_checker_id="goal"
+                  error_code_id="{follow_path_error_code}"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

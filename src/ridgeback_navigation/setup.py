@@ -21,7 +21,7 @@ setup(
         ),
         (
             os.path.join('share', package_name, 'config'),
-            glob('config/*.yaml')
+            glob('config/*.yaml') + glob('config/*.xml')
         ),
         (
             os.path.join('share', package_name, 'launch'),
@@ -44,6 +44,7 @@ setup(
 
     entry_points={
         'console_scripts': [
+            'r01_precision = ridgeback_navigation.r01_precision:main',
             'pitch_monitor_node = ridgeback_navigation.pitch_monitor_node:main',
             'sensor_monitor_node = ridgeback_navigation.sensor_monitor_node:main',
             'path_share_node = ridgeback_navigation.path_share_node:main',
