@@ -44,6 +44,7 @@ setup(
 
     entry_points={
         'console_scripts': [
+            'pitch_monitor_node = ridgeback_navigation.pitch_monitor_node:main',
             'sensor_monitor_node = ridgeback_navigation.sensor_monitor_node:main',
             'path_share_node = ridgeback_navigation.path_share_node:main',
             'navigation_test_node = ridgeback_navigation.navigation_test_node:main',

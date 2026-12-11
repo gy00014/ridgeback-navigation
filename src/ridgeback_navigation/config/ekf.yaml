@@ -1,0 +1,101 @@
+/**:
+  ros__parameters:
+
+    # ======================================
+    # 1. 기본 설정
+    # ======================================
+
+    use_sim_time: true
+
+    frequency: 30.0
+
+    sensor_timeout: 0.2
+
+    two_d_mode: true
+
+    print_diagnostics: true
+
+    debug: false
+
+    publish_acceleration: false
+
+    # 초기 테스트에서는 TF 중복 발행 방지
+    publish_tf: false
+
+    reset_on_time_jump: true
+
+
+    # ======================================
+    # 2. TF 좌표계
+    # ======================================
+
+    map_frame: map
+
+    odom_frame: r01/odom
+
+    base_link_frame: r01/base_link
+
+    world_frame: r01/odom
+
+    transform_time_offset: 0.0
+
+    transform_timeout: 0.0
+
+
+    # ======================================
+    # 3. Wheel Odometry
+    # ======================================
+
+    odom0: odom
+
+    # 순서:
+    # X, Y, Z
+    # Roll, Pitch, Yaw
+    # Vx, Vy, Vz
+    # Vroll, Vpitch, Vyaw
+    # Ax, Ay, Az
+
+    odom0_config: [
+      false, false, false,
+      false, false, false,
+      true,  true,  false,
+      false, false, true,
+      false, false, false
+    ]
+
+    odom0_queue_size: 10
+
+    odom0_differential: false
+
+    odom0_relative: false
+
+
+    # ======================================
+    # 4. IMU
+    # ======================================
+
+    imu0: imu/data
+
+    imu0_config: [
+      false, false, false,
+      false, false, false,
+      false, false, false,
+      false, false, true,
+      false, false, false
+    ]
+
+    imu0_queue_size: 20
+
+    imu0_differential: false
+
+    imu0_relative: false
+
+    imu0_remove_gravitational_acceleration: false
+
+
+    # ======================================
+    # 5. 제어 입력
+    # ======================================
+
+    use_control: false
+
