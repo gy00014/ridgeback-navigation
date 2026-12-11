@@ -1,0 +1,40 @@
+fleet:
+  robot_count: 4
+  use_sim_time: true
+  global_frame: map
+
+  position_unit: m
+  angle_unit: rad
+
+  goal_tolerance:
+    xy: 0.10
+    yaw: 0.1745329252
+
+  robots:
+    r01:
+      namespace: r01
+      odom_frame: r01/odom
+      base_frame: r01/base_link
+      charger_id: charger_01
+      navigation_action: /r01/navigate_to_pose
+
+    r02:
+      namespace: r02
+      odom_frame: r02/odom
+      base_frame: r02/base_link
+      charger_id: charger_02
+      navigation_action: /r02/navigate_to_pose
+
+    r03:
+      namespace: r03
+      odom_frame: r03/odom
+      base_frame: r03/base_link
+      charger_id: charger_03
+      navigation_action: /r03/navigate_to_pose
+
+    r04:
+      namespace: r04
+      odom_frame: r04/odom
+      base_frame: r04/base_link
+      charger_id: charger_04
+      navigation_action: /r04/navigate_to_pose
