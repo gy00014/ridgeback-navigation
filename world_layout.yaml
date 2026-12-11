@@ -1,0 +1,1098 @@
+{
+  "layout_version": "0.8",
+  "frame_id": "map",
+  "units": {
+    "length": "m",
+    "yaw": "rad"
+  },
+  "status": "exported from saved USD; docking and route clearance unverified",
+  "source": "garage_v08.usda",
+  "entries": {
+    "LargeWarehouse": {
+      "prim_path": "/World/LargeWarehouse",
+      "position": [
+        -18.0,
+        6.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        -18.9,
+        1.15,
+        0.0
+      ],
+      "aabb_max": [
+        -17.1,
+        10.85,
+        3.63
+      ],
+      "aabb_size": [
+        1.8,
+        9.7,
+        3.63
+      ]
+    },
+    "LargeWarehouse/ForkApproach1": {
+      "prim_path": "/World/LargeWarehouse/ForkApproach1",
+      "position": [
+        -14.0,
+        2.5,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "forklift_approach"
+    },
+    "LargeWarehouse/Pallet1": {
+      "prim_path": "/World/LargeWarehouse/Pallet1",
+      "position": [
+        -18.0,
+        2.5,
+        0.225
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        1.2,
+        1.0,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          -18.6,
+          2.0,
+          0.225
+        ],
+        [
+          -17.4,
+          2.0,
+          0.225
+        ],
+        [
+          -17.4,
+          3.0,
+          0.225
+        ],
+        [
+          -18.6,
+          3.0,
+          0.225
+        ]
+      ],
+      "surface_height": 0.225
+    },
+    "LargeWarehouse/ForkApproach2": {
+      "prim_path": "/World/LargeWarehouse/ForkApproach2",
+      "position": [
+        -14.0,
+        6.0,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "forklift_approach"
+    },
+    "LargeWarehouse/Pallet2": {
+      "prim_path": "/World/LargeWarehouse/Pallet2",
+      "position": [
+        -18.0,
+        6.0,
+        0.225
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        1.2,
+        1.0,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          -18.6,
+          5.5,
+          0.225
+        ],
+        [
+          -17.4,
+          5.5,
+          0.225
+        ],
+        [
+          -17.4,
+          6.5,
+          0.225
+        ],
+        [
+          -18.6,
+          6.5,
+          0.225
+        ]
+      ],
+      "surface_height": 0.225
+    },
+    "LargeWarehouse/ForkApproach3": {
+      "prim_path": "/World/LargeWarehouse/ForkApproach3",
+      "position": [
+        -14.0,
+        9.5,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "forklift_approach"
+    },
+    "LargeWarehouse/Pallet3": {
+      "prim_path": "/World/LargeWarehouse/Pallet3",
+      "position": [
+        -18.0,
+        9.5,
+        0.225
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        1.2,
+        1.0,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          -18.6,
+          9.0,
+          0.225
+        ],
+        [
+          -17.4,
+          9.0,
+          0.225
+        ],
+        [
+          -17.4,
+          10.0,
+          0.225
+        ],
+        [
+          -18.6,
+          10.0,
+          0.225
+        ]
+      ],
+      "surface_height": 0.225
+    },
+    "TransferStation": {
+      "prim_path": "/World/TransferStation",
+      "position": [
+        -10.0,
+        2.5,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        -10.8,
+        1.5,
+        0.005
+      ],
+      "aabb_max": [
+        -9.2,
+        3.5,
+        0.675
+      ],
+      "aabb_size": [
+        1.6,
+        2.0,
+        0.67
+      ]
+    },
+    "TransferStation/ForkApproach": {
+      "prim_path": "/World/TransferStation/ForkApproach",
+      "position": [
+        -12.8,
+        2.5,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "forklift_approach"
+    },
+    "TransferStation/RobotApproach": {
+      "prim_path": "/World/TransferStation/RobotApproach",
+      "position": [
+        -7.5,
+        2.5,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "approach"
+    },
+    "TransferStation/Workspace": {
+      "prim_path": "/World/TransferStation/Workspace",
+      "position": [
+        -10.0,
+        2.5,
+        0.675
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        1.2,
+        1.4,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          -10.6,
+          1.8,
+          0.675
+        ],
+        [
+          -9.4,
+          1.8,
+          0.675
+        ],
+        [
+          -9.4,
+          3.2,
+          0.675
+        ],
+        [
+          -10.6,
+          3.2,
+          0.675
+        ]
+      ],
+      "surface_height": 0.675
+    },
+    "PartsRack": {
+      "prim_path": "/World/PartsRack",
+      "position": [
+        -7.0,
+        10.5,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        -9.0,
+        9.9,
+        -0.0
+      ],
+      "aabb_max": [
+        -5.0,
+        11.1,
+        2.56
+      ],
+      "aabb_size": [
+        4.0,
+        1.2,
+        2.56
+      ]
+    },
+    "PartsRack/Approach0": {
+      "prim_path": "/World/PartsRack/Approach0",
+      "position": [
+        -8.0,
+        8.5,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "approach"
+    },
+    "PartsRack/Workspace0": {
+      "prim_path": "/World/PartsRack/Workspace0",
+      "position": [
+        -8.0,
+        10.2,
+        0.86
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        1.6,
+        0.4,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          -8.8,
+          10.0,
+          0.86
+        ],
+        [
+          -7.2,
+          10.0,
+          0.86
+        ],
+        [
+          -7.2,
+          10.4,
+          0.86
+        ],
+        [
+          -8.8,
+          10.4,
+          0.86
+        ]
+      ],
+      "surface_height": 0.86
+    },
+    "PartsRack/Approach1": {
+      "prim_path": "/World/PartsRack/Approach1",
+      "position": [
+        -6.0,
+        8.5,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "approach"
+    },
+    "PartsRack/Workspace1": {
+      "prim_path": "/World/PartsRack/Workspace1",
+      "position": [
+        -6.0,
+        10.2,
+        0.86
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        1.6,
+        0.4,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          -6.8,
+          10.0,
+          0.86
+        ],
+        [
+          -5.2,
+          10.0,
+          0.86
+        ],
+        [
+          -5.2,
+          10.4,
+          0.86
+        ],
+        [
+          -6.8,
+          10.4,
+          0.86
+        ]
+      ],
+      "surface_height": 0.86
+    },
+    "Station1": {
+      "prim_path": "/World/Station1",
+      "position": [
+        -2.0,
+        7.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        -4.5,
+        3.6,
+        -0.0
+      ],
+      "aabb_max": [
+        0.5,
+        10.4,
+        3.0
+      ],
+      "aabb_size": [
+        5.0,
+        6.8,
+        3.0
+      ]
+    },
+    "Station1/VehicleDock": {
+      "prim_path": "/World/Station1/VehicleDock",
+      "position": [
+        -2.0,
+        7.0,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "vehicle_route"
+    },
+    "Car1": {
+      "prim_path": "/World/Car1",
+      "position": [
+        -2.0,
+        7.0,
+        0.3
+      ],
+      "yaw": 0.0,
+      "kind": "vehicle",
+      "aabb_min": [
+        -3.05,
+        4.6,
+        0.3
+      ],
+      "aabb_max": [
+        -0.95,
+        9.4,
+        1.6
+      ],
+      "aabb_size": [
+        2.1,
+        4.8,
+        1.3
+      ]
+    },
+    "Worker1": {
+      "prim_path": "/World/Worker1",
+      "position": [
+        1.5,
+        7.4,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        1.2,
+        7.1,
+        0.0
+      ],
+      "aabb_max": [
+        1.8,
+        7.7,
+        1.75
+      ],
+      "aabb_size": [
+        0.6,
+        0.6,
+        1.75
+      ]
+    },
+    "Tray1": {
+      "prim_path": "/World/Tray1",
+      "position": [
+        1.5,
+        5.6,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        0.9,
+        5.2,
+        0.0
+      ],
+      "aabb_max": [
+        2.1,
+        6.0,
+        0.8
+      ],
+      "aabb_size": [
+        1.2,
+        0.8,
+        0.8
+      ]
+    },
+    "Tray1/Approach": {
+      "prim_path": "/World/Tray1/Approach",
+      "position": [
+        3.6,
+        5.6,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "approach"
+    },
+    "Tray1/Workspace": {
+      "prim_path": "/World/Tray1/Workspace",
+      "position": [
+        1.5,
+        5.6,
+        0.8
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        1.0,
+        0.6,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          1.0,
+          5.3,
+          0.8
+        ],
+        [
+          2.0,
+          5.3,
+          0.8
+        ],
+        [
+          2.0,
+          5.9,
+          0.8
+        ],
+        [
+          1.0,
+          5.9,
+          0.8
+        ]
+      ],
+      "surface_height": 0.8
+    },
+    "Station2": {
+      "prim_path": "/World/Station2",
+      "position": [
+        9.0,
+        7.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        6.5,
+        3.6,
+        -0.0
+      ],
+      "aabb_max": [
+        11.5,
+        10.4,
+        3.0
+      ],
+      "aabb_size": [
+        5.0,
+        6.8,
+        3.0
+      ]
+    },
+    "Station2/VehicleDock": {
+      "prim_path": "/World/Station2/VehicleDock",
+      "position": [
+        9.0,
+        7.0,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "vehicle_route"
+    },
+    "Car2": {
+      "prim_path": "/World/Car2",
+      "position": [
+        9.0,
+        7.0,
+        0.3
+      ],
+      "yaw": 0.0,
+      "kind": "vehicle",
+      "aabb_min": [
+        7.95,
+        4.6,
+        0.3
+      ],
+      "aabb_max": [
+        10.05,
+        9.4,
+        1.6
+      ],
+      "aabb_size": [
+        2.1,
+        4.8,
+        1.3
+      ]
+    },
+    "Worker2": {
+      "prim_path": "/World/Worker2",
+      "position": [
+        12.5,
+        7.4,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        12.2,
+        7.1,
+        0.0
+      ],
+      "aabb_max": [
+        12.8,
+        7.7,
+        1.75
+      ],
+      "aabb_size": [
+        0.6,
+        0.6,
+        1.75
+      ]
+    },
+    "Tray2": {
+      "prim_path": "/World/Tray2",
+      "position": [
+        12.5,
+        5.6,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        11.9,
+        5.2,
+        0.0
+      ],
+      "aabb_max": [
+        13.1,
+        6.0,
+        0.8
+      ],
+      "aabb_size": [
+        1.2,
+        0.8,
+        0.8
+      ]
+    },
+    "Tray2/Approach": {
+      "prim_path": "/World/Tray2/Approach",
+      "position": [
+        14.6,
+        5.6,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "approach"
+    },
+    "Tray2/Workspace": {
+      "prim_path": "/World/Tray2/Workspace",
+      "position": [
+        12.5,
+        5.6,
+        0.8
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        1.0,
+        0.6,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          12.0,
+          5.3,
+          0.8
+        ],
+        [
+          13.0,
+          5.3,
+          0.8
+        ],
+        [
+          13.0,
+          5.9,
+          0.8
+        ],
+        [
+          12.0,
+          5.9,
+          0.8
+        ]
+      ],
+      "surface_height": 0.8
+    },
+    "ToolTable": {
+      "prim_path": "/World/ToolTable",
+      "position": [
+        1.683466,
+        -10.116982,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        -4.266515,
+        -11.565837,
+        0.0
+      ],
+      "aabb_max": [
+        7.633448,
+        -8.668127,
+        0.84
+      ],
+      "aabb_size": [
+        11.899963,
+        2.89771,
+        0.84
+      ]
+    },
+    "ToolTable/Approach0": {
+      "prim_path": "/World/ToolTable/Approach0",
+      "position": [
+        -2.056522,
+        -5.04599,
+        0.0
+      ],
+      "yaw": -1.570796,
+      "kind": "approach"
+    },
+    "ToolTable/Workspace0": {
+      "prim_path": "/World/ToolTable/Workspace0",
+      "position": [
+        -2.056522,
+        -9.392555,
+        0.8
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        2.0,
+        0.4,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          -3.756517,
+          -9.875506,
+          0.8
+        ],
+        [
+          -0.356527,
+          -9.875506,
+          0.8
+        ],
+        [
+          -0.356527,
+          -8.909603,
+          0.8
+        ],
+        [
+          -3.756517,
+          -8.909603,
+          0.8
+        ]
+      ],
+      "surface_height": 0.8
+    },
+    "ToolTable/Approach1": {
+      "prim_path": "/World/ToolTable/Approach1",
+      "position": [
+        1.683466,
+        -5.04599,
+        0.0
+      ],
+      "yaw": -1.570796,
+      "kind": "approach"
+    },
+    "ToolTable/Workspace1": {
+      "prim_path": "/World/ToolTable/Workspace1",
+      "position": [
+        1.683466,
+        -9.392555,
+        0.8
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        2.0,
+        0.4,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          -0.016528,
+          -9.875506,
+          0.8
+        ],
+        [
+          3.383461,
+          -9.875506,
+          0.8
+        ],
+        [
+          3.383461,
+          -8.909603,
+          0.8
+        ],
+        [
+          -0.016528,
+          -8.909603,
+          0.8
+        ]
+      ],
+      "surface_height": 0.8
+    },
+    "ToolTable/Approach2": {
+      "prim_path": "/World/ToolTable/Approach2",
+      "position": [
+        5.423455,
+        -5.04599,
+        0.0
+      ],
+      "yaw": -1.570796,
+      "kind": "approach"
+    },
+    "ToolTable/Workspace2": {
+      "prim_path": "/World/ToolTable/Workspace2",
+      "position": [
+        5.423455,
+        -9.392555,
+        0.8
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        2.0,
+        0.4,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          3.72346,
+          -9.875506,
+          0.8
+        ],
+        [
+          7.123449,
+          -9.875506,
+          0.8
+        ],
+        [
+          7.123449,
+          -8.909603,
+          0.8
+        ],
+        [
+          3.72346,
+          -8.909603,
+          0.8
+        ]
+      ],
+      "surface_height": 0.8
+    },
+    "ScrapStorage": {
+      "prim_path": "/World/ScrapStorage",
+      "position": [
+        18.8,
+        8.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        17.8,
+        6.5,
+        -0.0
+      ],
+      "aabb_max": [
+        19.8,
+        9.5,
+        0.8
+      ],
+      "aabb_size": [
+        2.0,
+        3.0,
+        0.8
+      ]
+    },
+    "ScrapStorage/Approach": {
+      "prim_path": "/World/ScrapStorage/Approach",
+      "position": [
+        16.2,
+        8.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "approach"
+    },
+    "ScrapStorage/Workspace": {
+      "prim_path": "/World/ScrapStorage/Workspace",
+      "position": [
+        18.3,
+        8.0,
+        0.6
+      ],
+      "yaw": 0.0,
+      "kind": "workspace",
+      "workspace_size": [
+        0.6,
+        2.4,
+        0.0
+      ],
+      "workspace_corners_world": [
+        [
+          18.0,
+          6.8,
+          0.6
+        ],
+        [
+          18.6,
+          6.8,
+          0.6
+        ],
+        [
+          18.6,
+          9.2,
+          0.6
+        ],
+        [
+          18.0,
+          9.2,
+          0.6
+        ]
+      ],
+      "surface_height": 0.6
+    },
+    "ChargingArea": {
+      "prim_path": "/World/ChargingArea",
+      "position": [
+        -14.0,
+        -9.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "asset",
+      "aabb_min": [
+        -17.0,
+        -11.5,
+        -0.0
+      ],
+      "aabb_max": [
+        -11.0,
+        -6.5,
+        0.006
+      ],
+      "aabb_size": [
+        6.0,
+        5.0,
+        0.006
+      ]
+    },
+    "ChargingArea/Robot1": {
+      "prim_path": "/World/ChargingArea/Robot1",
+      "position": [
+        -15.5,
+        -7.7,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "spawn"
+    },
+    "ChargingArea/Robot2": {
+      "prim_path": "/World/ChargingArea/Robot2",
+      "position": [
+        -12.5,
+        -7.7,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "spawn"
+    },
+    "ChargingArea/Robot3": {
+      "prim_path": "/World/ChargingArea/Robot3",
+      "position": [
+        -15.5,
+        -10.3,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "spawn"
+    },
+    "ChargingArea/Robot4": {
+      "prim_path": "/World/ChargingArea/Robot4",
+      "position": [
+        -12.5,
+        -10.3,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "spawn"
+    },
+    "ForkliftSpawn": {
+      "prim_path": "/World/ForkliftSpawn",
+      "position": [
+        -14.0,
+        -0.5,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "spawn"
+    },
+    "VehicleRoutes": {
+      "prim_path": "/World/VehicleRoutes",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "kind": "route_group"
+    },
+    "VehicleRoutes/Outside": {
+      "prim_path": "/World/VehicleRoutes/Outside",
+      "position": [
+        24.0,
+        -3.0,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "vehicle_route"
+    },
+    "VehicleRoutes/Entrance": {
+      "prim_path": "/World/VehicleRoutes/Entrance",
+      "position": [
+        20.0,
+        -3.0,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "vehicle_route"
+    },
+    "VehicleRoutes/Inside": {
+      "prim_path": "/World/VehicleRoutes/Inside",
+      "position": [
+        17.0,
+        -3.0,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "vehicle_route"
+    },
+    "VehicleRoutes/Turn1": {
+      "prim_path": "/World/VehicleRoutes/Turn1",
+      "position": [
+        3.0,
+        -3.0,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "vehicle_route"
+    },
+    "VehicleRoutes/Turn2": {
+      "prim_path": "/World/VehicleRoutes/Turn2",
+      "position": [
+        14.0,
+        -3.0,
+        0.0
+      ],
+      "yaw": 3.141593,
+      "kind": "vehicle_route"
+    },
+    "VehicleRoutes/PreLift1": {
+      "prim_path": "/World/VehicleRoutes/PreLift1",
+      "position": [
+        -2.0,
+        2.0,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "vehicle_route"
+    },
+    "VehicleRoutes/PreLift2": {
+      "prim_path": "/World/VehicleRoutes/PreLift2",
+      "position": [
+        9.0,
+        2.0,
+        0.0
+      ],
+      "yaw": 1.570796,
+      "kind": "vehicle_route"
+    }
+  }
+}

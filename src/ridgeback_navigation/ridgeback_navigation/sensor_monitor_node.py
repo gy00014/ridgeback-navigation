@@ -367,7 +367,7 @@ class SensorMonitorNode(Node):
         angular = msg.angular_velocity
         accel = msg.linear_acceleration
 
-        orientation_available = (
+        orientation_available = bool(
             msg.orientation_covariance[0] != -1.0
         )
 
